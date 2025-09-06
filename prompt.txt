@@ -1,0 +1,1 @@
+Utwórz plik o nazwie strategy.py i dodaj do niego prostą strategię SMA – średnią kroczącą 20/50. Strategia powinna mieć funkcję get_signal(prices), która zwraca 'BUY', 'SELL' albo 'HOLD'.
